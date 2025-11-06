@@ -1,0 +1,2 @@
+# Dataset_Personal_Vivian_Palma.ipynb
+Inspección
